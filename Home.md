@@ -2,7 +2,7 @@ Welcome to the 42_libft wiki!
 
 # Link Collection
 
-## Makefile: Documentaion for ar (with flags)
+## Makefile: Documentation for ar (with flags)
 https://www.mkssoftware.com/docs/man1/ar.1.asp
 
 ## About free-ing objects after malloc:
