@@ -55,6 +55,9 @@ https://stackoverflow.com/questions/10024279/how-to-use-shell-commands-in-makefi
 ### Implicit variables
 https://www.gnu.org/software/make/manual/html_node/Implicit-Variables.html  
 
+## Target rules
+https://stackoverflow.com/questions/9233447/what-is-the-makefile-target-c-o-for  
+
 ### Awk command:
 https://www.cyberciti.biz/faq/how-to-print-filename-with-awk-on-linux-unix/
 https://stackoverflow.com/questions/11106588/use-awk-to-extract-row-records-contain-specific-word
